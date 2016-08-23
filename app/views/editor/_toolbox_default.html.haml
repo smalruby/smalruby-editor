@@ -264,6 +264,7 @@
 
   - category = 'sound'
   %category{:name => tt('.sound')}
+
     -# [▼プリセット音声]の音を鳴らす
     %block{:type => "#{category}_play"}
       %value{:name => 'NAME'}
@@ -272,8 +273,10 @@
     -# すべての音を止める
     -#%block{:type => "#{category}_stop"}
 
-    -# 変数:ボリューム
-    -#%block{:type => "#{category}_volume"}
+    %block{:type => "#{category}_set_volume"}
+      = toolbox_number_value('VOLUME', 100)
+
+    %block{:type => "#{category}_volume"}
 
   - category = 'pen'
   %category{:name => tt('.pen')}
@@ -303,6 +306,18 @@
 
     -# [▼キャラクター]にぶつかったとき
     %block{:type => "#{category}_on_hit"}
+
+    -# [▼メッセージ]を受け取ったとき
+    %block{:type => '#{category}_when_i_receive'}
+      = toolbox_text_value('TEXT', tt('.text'))
+
+    -# [▼メッセージ]を送る
+    %block{:type => '#{category}_broadcast'}
+      = toolbox_text_value('TEXT', tt('.text'))
+
+    -# [▼メッセージ]を送って、待つ
+    -#%block{:type => '#{category}_broadcast_and_wait'}
+    -# = toolbox_text_value('TEXT', tt('.message'))
 
   - category = 'control'
   %category{:name => tt('.control')}

@@ -119,9 +119,15 @@ Blockly.Msg.BLOCKS_MOTION_SELF_ANGLE = '■向き';
 
 // blocks/events.js.coffee.erb
 Blockly.Msg.BLOCKS_EVENTS_ON_START = '♣実行ボタンがクリックされたとき';
-Blockly.Msg.BLOCKS_EVENTS_ON_KEY_PUSH_OR_DOWN = '♣キーボードの %1 が %2 のとき';
+Blockly.Msg.BLOCKS_EVENTS_ON_KEY_PUSH_OR_DOWN = '♣キーボードの %1 が %2 とき';
 Blockly.Msg.BLOCKS_EVENTS_ON_CLICK = '♣キャラクターがクリックされたとき';
 Blockly.Msg.BLOCKS_EVENTS_ON_HIT = '♣%1 にぶつかったとき';
+Blockly.Msg.BLOCKS_EVENTS_MESSAGES = '%1';
+Blockly.Msg.BLOCKS_EVENTS_MESSAGES1 = 'メッセージ1';
+Blockly.Msg.BLOCKS_EVENTS_MESSAGES2 = 'メッセージ2'
+Blockly.Msg.BLOCKS_EVENTS_WHEN_I_RECEIVE = '♣%1 を受け取ったとき';
+Blockly.Msg.BLOCKS_EVENTS_BROADCAST = '♣%1 を送る';
+// Blockly.Msg.BLOCKS_EVENTS_BROADCAST_AND_WAIT = '♣%1 を送って、待つ';
 
 
 // blocks/sensing.js.coffee.erb
@@ -209,6 +215,8 @@ Blockly.Msg.BLOCKS_SOUND_PRESET_SOUNDS_PIANO_RA = 'ピアノのラ';
 Blockly.Msg.BLOCKS_SOUND_PRESET_SOUNDS_PIANO_SI = 'ピアノのシ';
 Blockly.Msg.BLOCKS_SOUND_PRESET_SOUNDS_PIANO_DO_2 = 'ピアノの高いド';
 Blockly.Msg.BLOCKS_SOUND_PLAY = '♪%1 の音を鳴らす';
+Blockly.Msg.BLOCKS_SOUND_SET_VOLUME = '♪音量を %1 ％にする';
+Blockly.Msg.BLOCKS_SOUND_VOLUME = '♪音量';
 
 
 // blocks/looks.js.coffee.erb
